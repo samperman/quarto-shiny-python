@@ -1,0 +1,5 @@
+.quarto
+__pycache__
+app.py
+index.html
+index_files

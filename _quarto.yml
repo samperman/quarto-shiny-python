@@ -1,0 +1,19 @@
+project:
+  type: default
+  title: "Interactive Data Explorer"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: right
+    code-fold: false
+    code-tools: true
+    grid:
+      sidebar-width: 300px
+      body-width: 900px
+      margin-width: 200px
+
+execute:
+  freeze: false
+  cache: false
